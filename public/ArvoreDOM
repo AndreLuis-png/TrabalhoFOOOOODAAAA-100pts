@@ -1,0 +1,22 @@
+Document
+└── html
+    └── body
+        ├── header
+        │   └── h1
+        │
+        ├── main
+        │   └── section (.cards)
+        │       ├── div (#card-cpu .card)
+        │       │   ├── h2
+        │       │   └── p (#cpu-valor)
+        │       │
+        │       ├── div (#card-ram .card)
+        │       │   ├── h2
+        │       │   └── p (#ram-valor)
+        │       │
+        │       └── div (#card-temp .card)
+        │           ├── h2
+        │           └── p (#temp-valor)
+        │
+        └── footer
+            └── p

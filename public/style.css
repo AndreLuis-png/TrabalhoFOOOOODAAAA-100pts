@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #121212;
+    color: white;
+}
+
+header, footer {
+    text-align: center;
+    padding: 15px;
+    background: #1f1f1f;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.card {
+    background: #2a2a2a;
+    padding: 20px;
+    border-radius: 10px;
+    width: 25%;
+    text-align: center;
+    border: 2px solid transparent;
+}
+
+.alerta-critico {
+    background-color: #5a0000;
+    border: 2px solid red;
+}
